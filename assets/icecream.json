@@ -1,0 +1,44 @@
+{
+  "icecreams": [
+    {
+      "flavor": "Vanilla",
+      "description": "Classic creamy vanilla ice cream made with fresh milk and real vanilla beans.",
+      "toppings": ["chocolate syrup", "sprinkles", "cherries"],
+      "price": 80,
+      "image": "https://example.com/images/vanilla.jpg",
+      "ingredients": ["milk", "sugar", "cream", "vanilla extract"]
+    },
+    {
+      "flavor": "Chocolate",
+      "description": "Rich and smooth chocolate ice cream with a deep cocoa taste.",
+      "toppings": ["choco chips", "whipped cream", "brownie chunks"],
+      "price": 100,
+      "image": "https://example.com/images/chocolate.jpg",
+      "ingredients": ["milk", "sugar", "cocoa powder", "cream"]
+    },
+    {
+      "flavor": "Strawberry",
+      "description": "Refreshing strawberry ice cream made with real strawberry pulp.",
+      "toppings": ["fresh strawberries", "strawberry syrup", "wafer stick"],
+      "price": 90,
+      "image": "https://example.com/images/strawberry.jpg",
+      "ingredients": ["milk", "sugar", "cream", "strawberries"]
+    },
+    {
+      "flavor": "Mint Choco Chip",
+      "description": "Cool mint-flavored ice cream with crunchy chocolate chips.",
+      "toppings": ["dark chocolate drizzle", "mint leaves"],
+      "price": 110,
+      "image": "https://example.com/images/mint-choco.jpg",
+      "ingredients": ["milk", "sugar", "cream", "mint extract", "chocolate chips"]
+    },
+    {
+      "flavor": "Mango",
+      "description": "Tropical mango ice cream with a sweet and fruity taste.",
+      "toppings": ["mango chunks", "honey drizzle", "cashew nuts"],
+      "price": 95,
+      "image": "https://example.com/images/mango.jpg",
+      "ingredients": ["milk", "sugar", "cream", "mango pulp"]
+    }
+  ]
+}
